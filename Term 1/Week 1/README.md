@@ -64,6 +64,21 @@ The tool could also be misused. Since the results page shows the correct answer 
 
 ---
 
+## 3. Presentation -> [`presentation/`](presentation/)
+
+- [x] My group presented in this week
+- [x] Slides are in `presentation/`
+- [x] Proof of the live demo is in `presentation/` (recording, screenshots, or link)
+
+**Slides:** [Reloop.pdf](presentation/Reloop.pdf)
+
+**Live demo:** [ReL∞p — Math Quiz](https://reloop-math-fro-mch2.bolt.host/) - the website we showed in the demo, still online.
+
+**How did it go? What would I do differently next time?**
+I think it went well. We were well prepared and we answered the questions. What we could do differently is to make the demo more precise.
+
+---
+
 ## 4. Reflection
 
 What is the most important thing I learned this week? 
