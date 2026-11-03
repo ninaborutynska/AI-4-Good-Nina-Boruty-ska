@@ -59,5 +59,8 @@ The problem, the user, how it works, the results and how to run it are in the [h
 
 **What is the most important thing I learned this week?**
 
+I learned that for a computer a photo is only a grid of numbers, and the model learns patterns in these numbers. It doesn't "see" like a human.
+
 **Where does this connect to "AI for Good"?**
-_One concrete link to ethics, sustainability or social impact._
+
+If the training photos show only some people or places, the model works worse for everyone else. This can harm people, for example in face recognition.
