@@ -68,5 +68,8 @@ The problem, the user, how the data is collected, the model test, how to run it 
 
 **What is the most important thing I learned this week?**
 
+I learned that the order of words matters. "Good, not bad" and "bad, not good" have the same words, but only RNN/LSTM and transformers can tell the difference.
+
 **Where does this connect to "AI for Good"?**
-_One concrete link to ethics, sustainability or social impact._
+
+A model copies the stereotypes from the texts it learned from. After "The surgeon said that", the model chose "he" about six times more often than "she".
