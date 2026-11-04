@@ -1,68 +1,60 @@
 # Learning Goal 3
 
-**Title:**
-_A short, concrete name for this goal._
+**Title:** Prompt writing
 
 ---
 
 ## 1. What will you achieve?
 
-_State the goal clearly and concretely. What skill, output or milestone are you aiming for?
-Make it something that can be checked: a thing that exists, a number that is met, a skill you can demonstrate._
+By Week 16 I test 10 different prompts for the AI in our project, keep track of which ones give the best answers, and make a short prompt guide for my team.
 
-**I will be finished when:**
-_Write the finish line here, in one sentence._
+**I will be finished when:** A table with 10 tested prompts and a one-page prompt guide are in my portfolio.
 
 ---
 
 ## 2. Why do you want to achieve it?
 
-_Explain why this learning goal is of value to you. Not why it is generally useful - why it matters
-to you, your interests, your Big Project, or where you want to go after this minor._
+In Term 1 I noticed that AI often doesn't do what I ask (for example with the first prompt in Bolt.new). I want to learn to write prompts that give better results.
 
 ---
 
 ## 3. How will you achieve it?
 
-_What steps, activities or methods will you use? Break it into concrete actions, not intentions._
-
-1.
-2.
-3.
-4.
+1. Choose one task where our project uses AI.
+2. Write 10 different prompts for it.
+3. Compare the answers in a table.
+4. Write a short guide with tips for my team.
 
 ---
 
 ## 4. Who or what do you need?
 
-**People:**
-_Peers, instructors, domain experts - name them if you can, and say what you need from each._
+**People:** My team (to check the answers) and my supervisor (feedback).
 
-**Tools & software:**
+**Tools & software:** The AI tool our project uses.
 
-**Data & resources:**
+**Data & resources:** One task from our project.
 
-**Possible obstacles, and what I will do about them:**
+**Possible obstacles, and what I will do about them:** Our project may not use prompts directly. I test prompts on the AI tool we use while working on the project.
 
 ---
 
 ## 5. Timeline
 
-**Start date:**
+**Start date:** 2026-11-23 (Week 12)
 
-**Target completion date:**
+**Target completion date:** 2027-01-08 (Week 16)
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
-| 4 |  |  |
+| 1 (Week 12) | Task chosen | 2026-11-27 |
+| 2 (Week 14) | 10 prompts written and tested | 2026-12-11 |
+| 3 (Week 15) | Answers compared in a table | 2026-12-18 |
+| 4 (Week 16) | Prompt guide written | 2027-01-08 |
 
 ### Gantt chart
 
-_Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART_GUIDE.md).
-GitHub renders this automatically - you do not need any extra software._
+The dates are an estimate (Week 12 = 23 November 2026, Christmas break between Week 15 and Week 16).
 
 ```mermaid
 gantt
@@ -70,17 +62,15 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    section Prepare
+    Choose a task :a1, 2026-11-23, 5d
 
-    section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    section Test
+    Write and test 10 prompts :b1, 2026-11-30, 12d
 
     section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    Compare the answers in a table :c1, 2026-12-14, 5d
+    Write the prompt guide :c2, 2027-01-04, 5d
 ```
 
 ---

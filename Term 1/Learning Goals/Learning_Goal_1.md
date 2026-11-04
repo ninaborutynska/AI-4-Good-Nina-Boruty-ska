@@ -1,68 +1,60 @@
 # Learning Goal 1
 
-**Title:**
-_A short, concrete name for this goal._
+**Title:** AI tools for my work
 
 ---
 
 ## 1. What will you achieve?
 
-_State the goal clearly and concretely. What skill, output or milestone are you aiming for?
-Make it something that can be checked: a thing that exists, a number that is met, a skill you can demonstrate._
+By Week 16 I try 3 AI tools that could help our project, and write a short comparison: what each tool does well, what it does badly, and which one we chose.
 
-**I will be finished when:**
-_Write the finish line here, in one sentence._
+**I will be finished when:** The comparison of 3 tools is in my portfolio and our team has chosen one.
 
 ---
 
 ## 2. Why do you want to achieve it?
 
-_Explain why this learning goal is of value to you. Not why it is generally useful - why it matters
-to you, your interests, your Big Project, or where you want to go after this minor._
+In Term 1 I had to learn a new AI tool quickly in every hackathon. I want to be able to check for myself which tool is the best, instead of using the first one I find.
 
 ---
 
 ## 3. How will you achieve it?
 
-_What steps, activities or methods will you use? Break it into concrete actions, not intentions._
-
-1.
-2.
-3.
-4.
+1. Choose 3 tools together with my team.
+2. Test each tool on the same task from our project.
+3. Write down what worked and what didn't, with screenshots.
+4. Write the comparison and present it to my team.
 
 ---
 
 ## 4. Who or what do you need?
 
-**People:**
-_Peers, instructors, domain experts - name them if you can, and say what you need from each._
+**People:** My team (to decide which task to test) and my supervisor (feedback).
 
-**Tools & software:**
+**Tools & software:** The free versions of the 3 AI tools.
 
-**Data & resources:**
+**Data & resources:** One task or example from our project to test the tools on.
 
-**Possible obstacles, and what I will do about them:**
+**Possible obstacles, and what I will do about them:** Free versions of tools can be limited. I choose tools with a free plan or trial.
 
 ---
 
 ## 5. Timeline
 
-**Start date:**
+**Start date:** 2026-11-23 (Week 12)
 
-**Target completion date:**
+**Target completion date:** 2027-01-08 (Week 16)
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 |  |  |
-| 2 |  |  |
-| 3 |  |  |
-| 4 |  |  |
+| 1 (Week 12) | 3 tools chosen | 2026-11-27 |
+| 2 (Week 14) | All 3 tools tested | 2026-12-11 |
+| 3 (Week 15) | Comparison written | 2026-12-18 |
+| 4 (Week 16) | Comparison presented to my team | 2027-01-08 |
 
 ### Gantt chart
 
-_Replace the example below with your own. See [GANTT_CHART_GUIDE.md](GANTT_CHART_GUIDE.md).
-GitHub renders this automatically - you do not need any extra software._
+The dates are an estimate (Week 12 = 23 November 2026, Christmas break between Week 15 and Week 16).
 
 ```mermaid
 gantt
@@ -70,17 +62,15 @@ gantt
     dateFormat YYYY-MM-DD
     axisFormat %b %d
 
-    section Explore
-    Read up on the topic        :a1, 2027-02-01, 14d
-    Pick tools and approach     :a2, after a1, 7d
+    section Choose
+    Choose 3 tools :a1, 2026-11-23, 5d
 
-    section Build
-    First working version       :b1, after a2, 21d
-    Test and get feedback       :b2, after b1, 14d
+    section Test
+    Test the tools :b1, 2026-11-30, 12d
 
     section Finish
-    Improve based on feedback   :c1, after b2, 14d
-    Write up the result         :c2, after c1, 7d
+    Write the comparison :c1, 2026-12-14, 5d
+    Present it to the team :c2, 2027-01-04, 5d
 ```
 
 ---
