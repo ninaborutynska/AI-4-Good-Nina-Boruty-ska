@@ -1,60 +1,59 @@
 # Learning Goal 2
 
-**Title:** Basic Python
+**Title:** Understanding how Chat Buddy works
 
 ---
 
 ## 1. What will you achieve?
 
-By Week 17 I finish 2 beginner DataCamp courses in Python and use what I learned to write one small piece of code for our project myself.
+By Week 17 I can explain in my own words how Chat Buddy works on Pepper: how Pepper hears what someone says, how the AI comes up with an answer, and how Pepper says it back. Majed and Evaldas will explain their code to me along the way, in class, on a call or over WhatsApp.
 
-**I will be finished when:** I have 2 DataCamp certificates and one piece of code in our project that I wrote myself.
+**I will be finished when:** I have written a short step-by-step explanation of how Chat Buddy works, in my own words.
 
 ---
 
 ## 2. Why do you want to achieve it?
 
-Before this minor I had never programmed. I want to have the basics, so I can better understand what my partners do in the project.
+I had never programmed before this minor. I don't want to leave all the technical work to my teammates without understanding it, and I want to be able to explain our AI in the final presentation.
 
 ---
 
 ## 3. How will you achieve it?
 
-1. Choose 2 beginner Python courses on DataCamp.
-2. Do about 1 chapter a week.
-3. Choose with my team one small task in our project that I can code.
-4. Write it myself and only ask AI for explanations, not for the code.
+1. Ask Majed and Evaldas to explain the code to me whenever they add something new.
+2. Ask questions until I understand each part.
+3. Write down in my own words what I learned.
+4. Put it together into a short step-by-step explanation.
 
 ---
 
 ## 4. Who or what do you need?
 
-**People:** My team (to choose a task) and my supervisor (feedback).
+**People:** Majed and Evaldas (to explain the code), my team and my supervisor (feedback).
 
-**Tools & software:** DataCamp, Python.
+**Tools & software:** Our project's code on GitHub.
 
-**Data & resources:** The DataCamp course group (free).
+**Data & resources:** Time with Majed and Evaldas, in class, on a call or over WhatsApp.
 
-**Possible obstacles, and what I will do about them:** The code may be too difficult for me. I ask my teacher or classmates for help and choose a smaller task.
+**Possible obstacles, and what I will do about them:** Majed and Evaldas may be busy. I plan short moments with them in advance and ask my questions over WhatsApp when we can't meet.
 
 ---
 
 ## 5. Timeline
 
-**Start date:** 2026-11-23 (Week 12)
+**Start date:** 2026-11-30 (Week 13)
 
 **Target completion date:** 2027-01-15 (Week 17)
 
 | Milestone | What is done by then | Deadline |
 |---|---|---|
-| 1 (Week 14) | Course 1 finished | 2026-12-11 |
-| 2 (Week 15) | Code task chosen with my team | 2026-12-18 |
-| 3 (Week 16) | Course 2 finished | 2027-01-08 |
-| 4 (Week 17) | My code is finished | 2027-01-15 |
+| 1 (Week 13) | First explanation from Majed/Evaldas | 2026-12-04 |
+| 2 (Week 16) | I keep asking as the code grows | 2027-01-08 |
+| 3 (Week 17) | My step-by-step explanation is ready | 2027-01-15 |
 
 ### Gantt chart
 
-The dates are an estimate (Week 12 = 23 November 2026, Christmas break between Week 15 and Week 16).
+The dates are an estimate (Week 13 = 30 November 2026, Christmas break between Week 15 and Week 16).
 
 ```mermaid
 gantt
@@ -63,12 +62,11 @@ gantt
     axisFormat %b %d
 
     section Learn
-    Course 1 :a1, 2026-11-23, 19d
-    Course 2 :a2, 2026-12-14, 26d
+    First explanation :a1, 2026-11-30, 5d
+    Keep asking as the code grows :a2, 2026-12-07, 33d
 
-    section Apply
-    Choose a code task :b1, 2026-12-14, 5d
-    Write my code :b2, 2027-01-04, 12d
+    section Finish
+    Write my explanation :b1, 2027-01-11, 5d
 ```
 
 ---
