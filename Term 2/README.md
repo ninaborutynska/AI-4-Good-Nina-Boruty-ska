@@ -18,3 +18,7 @@ Weeks 11-20. This is where your **Big Project** and your **three learning goals*
 
 > Your instructor will confirm the exact Term 2 deliverables and deadlines. Until then, treat every
 > week as: *build something, write down what you learned, commit it.*
+
+## Big Project: Pepper Chat Buddy
+
+The group project lives in its own repository: https://github.com/ninaborutynska/pepper-chat-buddy
