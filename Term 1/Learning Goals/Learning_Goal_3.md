@@ -80,3 +80,4 @@ _Update this as you go through Term 2. Short entries are fine - but date them._
 | Date | What I did | Where I am now |
 |---|---|---|
 | 14.12.2026 | Found 6 sources, checked who wrote them, when, and where the data comes from. Dropped 1 (broken link, no data). | 5 sources chosen. Next: notes on each source |
+| 16.12.2026 | Wrote notes on all 5 sources: the main fact, what surprised me and why it is useful for our project | Notes done. Next: write the factsheet for my team |
