@@ -80,4 +80,4 @@ _Update this as you go through Term 2. Short entries are fine - but date them._
 
 | Date | What I did | Where I am now |
 |---|---|---|
-|  |  |  |
+| 16.12.2026 | Prepared 5 questions "from Riet" (warmth, loneliness, medicine, made-up facts, privacy) and sent them to Dylan | Waiting for Dylan's feedback. Next: choose 3 AI tools and test them together |
